@@ -1,0 +1,84 @@
+
+h1, h2, h3 {
+  color: #e41717;
+}
+
+.navbar {
+  border-bottom: 2px solid #f08080;
+}
+
+.btn-primary {
+  background-color: teal;
+  border: none;
+}
+
+.list-group-item {
+  background-color: #fff;
+  border-left: 5px solid #f08080;
+}
+
+/*salon background*/
+
+body {
+  background-image: url('../images/salon\ img.webp'); 
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+main {
+  background-color: rgba(255, 255, 255, 0.85); 
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2); 
+}
+/* review section*/
+.testimonials{
+  padding:20px;
+  background-color:lightgray;
+}
+.review-card{
+  border:1px solid lightgray;
+  box-shadow:0 4px 8px rgb(184, 28, 28) ;
+  padding: 20px;
+  border-radius: 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  background-color: #fff;
+}
+
+
+.review-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  background-color: #fdf6f0; /* soft warm tone */
+}
+
+.rating i{
+  color: gold;
+  margin-right: 2px;
+  font-size: 1.2rem;
+}
+
+form label, form input, form select, form button {
+  margin-bottom: 10px;
+}
+
+#registerBtn {
+  background-color:teal;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-weight: bold;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+#registerBtn:hover {
+  background-color: rgb(60, 71, 223);
+}
+
+#serviceForm{
+  margin: 0 auto;
+  padding: 20px;
+  border-radius: 10px;
+}
